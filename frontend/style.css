@@ -691,3 +691,9 @@ textarea:focus {
   from { transform: translateY(10px); opacity: 0; }
   to { transform: translateY(0); opacity: 1; }
 }
+
+/* Nhúng trong dashboard cá nhân: dùng hết bề ngang. Mở trực tiếp thì vẫn như cũ. */
+html.embedded .header-inner,
+html.embedded .main {
+  max-width: none;
+}
